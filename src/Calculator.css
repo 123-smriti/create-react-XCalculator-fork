@@ -1,0 +1,73 @@
+
+.calc-wrapper {
+  max-width: 700px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: "Georgia", serif;
+}
+
+.calc-title {
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+.calc-input {
+  width: 240px;
+  height: 28px;
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 28px;
+  border: 1px solid #666;
+  outline: none;
+}
+
+/* grid for buttons: 4 columns */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 88px);
+  grid-gap: 18px;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.buttons-grid button {
+  height: 72px;
+  width: 88px;
+  border-radius: 12px;
+  border: 3px solid #222;
+  background: #efefef;
+  font-size: 28px;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.25);
+}
+
+.buttons-grid button:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+
+.result-display {
+  margin-top: 12px;
+  height: 26px;
+  min-height: 26px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* responsive adjustments */
+@media (max-width: 520px) {
+  .buttons-grid {
+    grid-template-columns: repeat(4, 64px);
+    grid-gap: 12px;
+  }
+  .buttons-grid button {
+    height: 56px;
+    width: 64px;
+    font-size: 20px;
+  }
+  .calc-input {
+    width: 180px;
+  }
+}
